@@ -1,0 +1,45 @@
+{
+  "term": "Spring",
+  "year": "2006",
+  "level": [
+    "Undergraduate"
+  ],
+  "topics": [
+    [
+      "Humanities",
+      "Language",
+      "Chinese"
+    ]
+  ],
+  "legacy_uid": "2e1751c4-2bc8-03ef-1d76-be2fba84808c",
+  "instructors": {
+    "content": [
+      "b9948b5b-bab1-40e6-c210-e58ba753f54c"
+    ],
+    "website": "ocw-www"
+  },
+  "course_image": {
+    "content": "13b9047b-6965-90bf-0f23-7d0fcab41cc1",
+    "website": "21g-104-chinese-iv-regular-spring-2006"
+  },
+  "course_title": "Chinese IV (Regular)",
+  "course_description": "This is the last of the four courses (Chinese I through IV) that make up the foundation level (four semesters over two years in the normal curriculum) of MIT's regular (non-streamlined) Chinese program. Chinese IV is designed to consolidate conversational usage and grammatical and cultural knowledge encountered in the earlier courses, and to expand reading and listening abilities. It integrates the last part of _Learning Chinese_ (two units designed primarily for review of grammatical concepts and vocabulary growth) with material from Madeline Spring's _Making Connections_, designed to bolster listening skills, and Linda Hsai and Roger Yue's _Strange Stories from a Chinese Studio_, a collection of traditional stories that has been a favorite of students of Chinese for many decades and is used here to focus on reading. Reading for this course is primarily, but not exclusively, in the simplified character set that is the standard on the Mainland; readings in the traditional set that is standard in Taiwan are also assigned.\n\nStudents who have advanced through Chinese I, II, and III to reach this level, as well as those entering at Chinese IV, should review at least the late material in Chinese III before proceeding.\n\nChinese Sequence on OCW\n-----------------------\n\nMIT OpenCourseWare now offers a complete sequence of four Chinese language courses, covering beginning to intermediate levels of instruction at MIT. They can be used not just as the basis for taught courses, but also for self-instruction and elementary-to-intermediate review.\n\nThe four Chinese subjects provide the following materials: an online textbook in four parts, J. K. Wheatley's _Learning Chinese: A Foundation Course in Mandarin_; audio files of the main conversational and narrative material in this book; and syllabi and day-by-day schedules for each term.\n\n{{< tableopen >}}\n\n\n{{< theadopen >}}\n{{< tropen >}}\n{{< thopen >}}\nCHINESE\u00a0COURSES\n{{< thclose >}}\n{{< thopen >}}\nCOURSE\u00a0SITES\n{{< thclose >}}\n\n{{< trclose >}}\n\n{{< theadclose >}}\n{{< tropen >}}\n{{< tdopen >}}\nChinese I (Fall 2014)\n{{< tdclose >}}\n{{< tdopen >}}\n[21G.101/151](/courses/21g-101-chinese-i-regular-fall-2014/)\n{{< tdclose >}}\n\n{{< trclose >}}\n{{< tropen >}}\n{{< tdopen >}}\nChinese II (Spring 2014)\n{{< tdclose >}}\n{{< tdopen >}}\n[21G.102/152](/courses/21g-102-chinese-ii-regular-spring-2015/)\n{{< tdclose >}}\n\n{{< trclose >}}\n{{< tropen >}}\n{{< tdopen >}}\nChinese III (Fall 2005)\n{{< tdclose >}}\n{{< tdopen >}}\n[21G.103](/courses/21g-103-chinese-iii-regular-fall-2005/)\n{{< tdclose >}}\n\n{{< trclose >}}\n{{< tropen >}}\n{{< tdopen >}}\nChinese IV (Spring 2006)\n{{< tdclose >}}\n{{< tdopen >}}\n[21G.104](/courses/21g-104-chinese-iv-regular-spring-2006)\n{{< tdclose >}}\n\n{{< trclose >}}\n\n{{< tableclose >}}\n",
+  "department_numbers": [
+    "21G"
+  ],
+  "extra_course_numbers": "",
+  "primary_course_number": "21G.104",
+  "course_image_thumbnail": {
+    "content": "3bea3ee0-e491-edd7-ad75-568f9377ab09",
+    "website": "21g-104-chinese-iv-regular-spring-2006"
+  },
+  "learning_resource_types": [
+    "Demonstration Audio",
+    "Open Textbooks",
+    "Activity Assignments with Examples"
+  ],
+  "site_uid": "922ec739-99b7-4fe3-9a08-e2dd5eefbe5c",
+  "site_short_id": "21g.104-spring-2006",
+  "site_url_path": "courses/21g-104-chinese-iv-regular-spring-2006",
+  "title": "Course Metadata"
+}
